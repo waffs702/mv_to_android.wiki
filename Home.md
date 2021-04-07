@@ -45,6 +45,7 @@
 3. mv_to_androidの`app`フォルダ配下に、`htmlSource`フォルダを作成します。
 
 4. RPGツクールMVプロジェクトをAndroid/iOS用にデプロイメントします。
+    * **Android/iOS用にデプロイメントする場合、音声ファイルの`.ogg`ファイルがデプロイメントされるフォルダに含まれません。`.ogg`ファイルを使用する場合は、ウェブブラウザ向けでデプロイメントしてください。**
 
     ![ss1](https://raw.githubusercontent.com/wiki/waffs702/mv_to_android/images/android/ss1.jpg)
 
